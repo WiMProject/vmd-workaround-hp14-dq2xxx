@@ -161,3 +161,13 @@ cython_debug/
 
 *.DS_Store
 OCK_Files
+# local hackintosh-generated artifacts
+Results/
+SysReport/
+OCK_Files/
+Scripts/Hardware-Sniffer-CLI.exe
+Scripts/iasl.exe
+Scripts/macserial
+Scripts/macserial.exe
+Scripts/macserial.linux
+
